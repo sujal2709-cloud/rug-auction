@@ -1,0 +1,203 @@
+import img42 from "../assets/u1.jpg";
+import img43 from "../assets/u.jpg";
+import img44 from "../assets/u3.jpg";
+import img45 from "../assets/u4.jpg";
+import img46 from "../assets/u6.jpg";
+import img47 from "../assets/u7.jpg";
+import img48 from "../assets/u8.jpg";
+import img49 from "../assets/u9.jpg";
+import img50 from "../assets/u10.jpg";
+import img51 from "../assets/u11.jpg";
+import img52 from "../assets/u12.jpg";
+
+
+const rugdata = [
+  {
+    id: "auc_001",
+    title: "Vintage Persian Gabbeh Rug ",
+    auctioneer: "Millea Bros Ltd",
+    is_live: true,
+    viewers: 33,
+    start: "7 June 2026 12:00 PM",
+    location: "Boonton, NJ",
+    tags: ["Estate", "Furniture"],
+    imgMain: img42,
+   
+    estimatedPrice: "$400-$600",
+    currentBid: "$200",
+    bidCount: "0A",
+  },
+  {
+    id: "auc_002",
+    title: "Square Antique Irish Donegal Rug",
+    auctioneer: "Material Culture",
+    is_live: false,
+    viewers: 0,
+    start : "8 June 2026 12:00 PM",
+    location: "Philadelphia, PA",
+    tags: ["Textiles", "No Reserve"],
+    imgMain: img43,
+  
+    estimatedPrice: "$400-$600",
+    currentBid: "$200",
+    bidCount: "0A",
+  },
+  {
+    id: "auc_003",
+    title: "Antique Ziegler Persian Rug",
+    auctioneer: "The Benefit Shop Foundation Inc.",
+    is_live: true,
+    viewers: 112,
+    start: "9 July 2026 5:00 PM",
+    location: "Mount Kisco, NY",
+    tags: ["Eclectic", "Charity"],
+    imgMain: img44,
+   
+    estimatedPrice: "$400-$600",
+    currentBid: "$200",
+    bidCount: "0A",
+  },
+  {
+    id: "auc_004",
+    title: "Eclectic Home Finds",
+    auctioneer: "The Benefit Shop Foundation Inc.",
+    is_live: false,
+    viewers: 0,
+    start: "9 June 2026 5:00 PM",
+    location: "Mount Kisco, NY",
+    tags: ["Eclectic", "Charity"],
+    imgMain: img45,
+  
+    estimatedPrice: "$300-$500",
+    currentBid: "$150",
+    bidCount: "2A",
+  },
+
+  // NEW 4 (interchanged images)
+
+  {
+    id: "auc_005",
+    title: "Vintage Textile Auction",
+    auctioneer: "Millea Bros Ltd",
+    is_live: true,
+    viewers: 21,
+    start: "12 June 2026 6:00 PM",
+    location: "Boonton, NJ",
+    tags: ["Modern", "Decor"],
+    imgMain: img46,
+
+    estimatedPrice: "$500-$700",
+    currentBid: "$300",
+    bidCount: "5A",
+  },
+  {
+    id: "auc_006",
+    title: "Vintage Textile Auction",
+    auctioneer: "Material Culture",
+    is_live: false,
+    viewers: 0,
+    start: "15 June 2026 11:00 AM",
+    location: "Philadelphia, PA",
+    tags: ["Vintage", "Textiles"],
+    imgMain: img47,
+  
+    estimatedPrice: "$350-$550",
+    currentBid: "$250",
+    bidCount: "3A",
+  },
+  {
+    id: "auc_007",
+    title: "Modern Rugs Showcase",
+    auctioneer: "The Benefit Shop Foundation Inc.",
+    is_live: true,
+    viewers: 76,
+    start: "20 June 2026 4:30 PM",
+    location: "Mount Kisco, NY",
+    tags: ["Charity", "Art"],
+    imgMain: img48,
+   
+    estimatedPrice: "$450-$650",
+    currentBid: "$320",
+    bidCount: "6A",
+  },
+  {
+    id: "auc_008",
+    title: "Eclectic Home Finds",
+    auctioneer: "The Benefit Shop Foundation Inc.",
+    is_live: false,
+    viewers: 0,
+    start: "21 June 2026 2:00 PM",
+    location: "Mount Kisco, NY",
+    tags: ["Home", "Eclectic"],
+    imgMain: img49,
+    imgRight: img51,
+    estimatedPrice: "$375-$575",
+    currentBid: "$275",
+    bidCount: "4A",
+  },
+  {
+    id: "auc_009",
+    title: "Summer Estates: No Reserve Kilim Collection",
+    auctioneer: "Material Culture",
+    is_live: false,
+    viewers: 0,
+    start: "27 June 2026 10:00 AM",
+    location: "Philadelphia, PA",
+    tags: ["Textiles", "No Reserve"],
+    imgMain: img45,
+    imgLeft: img46,
+    imgRight: img47,
+    estimatedPrice: "$425-$625",
+    currentBid: "$280",
+    bidCount: "1A",
+  },
+  {
+    id: "auc_002",
+    title: "Square Size Antique  Rug",
+    auctioneer: "Material Culture",
+    is_live: false,
+    viewers: 0,
+    start : "8 June 2026 12:00 PM",
+    location: "Philadelphia, PA",
+    tags: ["Textiles", "No Reserve"],
+    imgMain: img50,
+    imgLeft: img46,
+    imgRight: img47,
+    estimatedPrice: "$400-$600",
+    currentBid: "$200",
+    bidCount: "0A",
+  },
+  {
+    id: "auc_003",
+    title: "Antique Ziegler Rug",
+    auctioneer: "The Benefit Shop Foundation Inc.",
+    is_live: true,
+    viewers: 112,
+    start: "9 July 2026 5:00 PM",
+    location: "Mount Kisco, NY",
+    tags: ["Eclectic", "Charity"],
+    imgMain: img51,
+    imgLeft: img49,
+    imgRight: img50,
+    estimatedPrice: "$400-$600",
+    currentBid: "$200",
+    bidCount: "0A",
+  },
+  {
+    id: "auc_008",
+    title: "Eclectic Home Finds",
+    auctioneer: "The Benefit Shop Foundation Inc.",
+    is_live: false,
+    viewers: 0,
+    start: "21 June 2026 2:00 PM",
+    location: "Mount Kisco, NY",
+    tags: ["Home", "Eclectic"],
+    imgMain: img52,
+    imgRight: img51,
+    estimatedPrice: "$375-$575",
+    currentBid: "$275",
+    bidCount: "4A",
+  },
+];
+
+export default rugdata;
